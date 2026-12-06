@@ -1,0 +1,11 @@
+geopandas>=1.0
+pyogrio
+shapely>=2.0
+pandas
+requests
+sqlalchemy>=2.0
+psycopg[binary]
+geoalchemy2
+python-dotenv
+statsmodels
+matplotlib
